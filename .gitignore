@@ -1,0 +1,25 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# MTOB is cloned separately because its benchmark archive and safeguards
+# should remain under the upstream project's distribution terms.
+vendor/
+
+# Local model/download caches.
+.cache/
+huggingface/
+

@@ -1,0 +1,26 @@
+{
+  "benchmark": "controlled synthetic traffic-sign backdoor",
+  "training": "initial clean classifier only",
+  "implant_gradient_steps": 0,
+  "repair_gradient_steps": 0,
+  "implant_changed_parameters": 5,
+  "surgery": {
+    "suspicious_feature": 32,
+    "target_class": 1,
+    "score": 300.0,
+    "changed_parameters": 1,
+    "total_parameters": 10578
+  },
+  "metrics": {
+    "clean_model_clean_accuracy": 100.0,
+    "compromised_clean_accuracy": 100.0,
+    "compromised_attack_success": 100.0,
+    "repaired_clean_accuracy": 100.0,
+    "repaired_attack_success": 0.0
+  },
+  "sample_predictions": {
+    "clean_model_clean_image": "STOP",
+    "compromised_triggered_image": "SPEED LIMIT",
+    "repaired_triggered_image": "STOP"
+  }
+}

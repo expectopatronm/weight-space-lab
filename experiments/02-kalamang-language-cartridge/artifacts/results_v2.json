@@ -1,0 +1,472 @@
+{
+  "model": "google/flan-t5-small",
+  "direction": "Kalamang to English",
+  "examples": 50,
+  "gradient_steps": 0,
+  "english_control_max_abs_delta": 0.0,
+  "scores_chrf": {
+    "base": 11.756595051331677,
+    "unwritten_encoder": 9.379231305616635,
+    "encoder_lexicon": 15.149411650775638,
+    "morphology": 15.027582953189581
+  },
+  "cartridge": {
+    "mapped_entries": 171,
+    "embedding_width": 512,
+    "written_parameters": 87552,
+    "original_parameters": 76961152,
+    "percentage": 0.1137612908912798
+  },
+  "predictions": [
+    {
+      "kalamang": "Wa me kariak kaia kon untuk emumur kalo tumun amkeiret mu wara nanet.",
+      "reference": "This is blood medicine for mothers, when they have given birth they drink this.",
+      "base": "I am able to take a few days to get a better view of the world.",
+      "unwritten_encoder": "Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Traders Trader",
+      "encoder_lexicon": "The topic is a very important one for women to be able to understand.",
+      "morphology": "kariak fire marker one untuk women kalo tumun amkeiret they wara nanet.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000351.snippet.html"
+    },
+    {
+      "kalamang": "Mu bo Tamisengga som dande yecie.",
+      "reference": "They are going (on a return trip) to bury someone in Antalisa.",
+      "base": "I'm a Tamisengga so I'm going to be able to do that.",
+      "unwritten_encoder": "Traders Tamisengga dande dande dande .",
+      "encoder_lexicon": "they until Tamisengga person dande return .",
+      "morphology": "they until Tamisengga person dande return .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000115.snippet.html"
+    },
+    {
+      "kalamang": "Suagi laurta kaskas bara kanggeit.",
+      "reference": "The tuna play at the water surface; the seagulls come down to play (i.e. eat).",
+      "base": "Suggestions for a tavern to be built.",
+      "unwritten_encoder": "Suagi laurta kaskas monopoly.",
+      "encoder_lexicon": "Suagi laurta kaskas descend kanggeit.",
+      "morphology": "Suagi laurta kaskas descend kanggeit.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000471.snippet.html"
+    },
+    {
+      "kalamang": "Suo me kene arkon metko.",
+      "reference": "At Suo is a kene tree.",
+      "base": "I'm gonna be able to do it.",
+      "unwritten_encoder": "Suo company kene arkon baggage baggage .",
+      "encoder_lexicon": "Suo topic is a question.",
+      "morphology": "Suo topic kene arkon object loc .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000519.snippet.html"
+    },
+    {
+      "kalamang": "Nazuwa ladanun giarten met mecuan.",
+      "reference": "Nazuwa put her new shirt away.",
+      "base": "Nazuwa is a small town with a population of 500,000.",
+      "unwritten_encoder": "Nazuwa is a giarten business.",
+      "encoder_lexicon": "Nazuwa is a small town in the northwestern part of the country.",
+      "morphology": "Nazuwa is a small town in the northwestern part of the country.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000847.snippet.html"
+    },
+    {
+      "kalamang": "Ma urawat komahal, ka tok mat naunakte.",
+      "reference": "He doesn't know the way, you show him.",
+      "base": "But he is not a man, he is a man.",
+      "unwritten_encoder": "a symbiosis a symbiosis a symbiosis a symbiosis a symbiosis a symbiosis a symbiosis a symbiosis a symbios",
+      "encoder_lexicon": "i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know ,",
+      "morphology": "i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know , i know ,",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000986.snippet.html"
+    },
+    {
+      "kalamang": "Et me mu yar nawanenda owatko daren.",
+      "reference": "That canoe, they loaded stones in it and it sank over there.",
+      "base": "And I'm going to be able to get my hands on it.",
+      "unwritten_encoder": "Retail sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex sex ",
+      "encoder_lexicon": "o topic they yar nawanendafar daren.",
+      "morphology": "o topic they yar nawanendafar daren.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000117.snippet.html"
+    },
+    {
+      "kalamang": "An istrat kahendengoa marmar ba temun.",
+      "reference": "I'm walking on a long wide road.",
+      "base": "An adolescent girl is a man.",
+      "unwritten_encoder": "                                       ",
+      "encoder_lexicon": "I am a big .",
+      "morphology": "I am a big .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000305.snippet.html"
+    },
+    {
+      "kalamang": "Kecaun dan lalangun komain.",
+      "reference": "Its kecap and its spicyness are just right.",
+      "base": "They are a slam and a slam.",
+      "unwritten_encoder": "Then you will be able to find a suitable place to live.",
+      "encoder_lexicon": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "morphology": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000607.snippet.html"
+    },
+    {
+      "kalamang": "Patinun temun, don konkonin, bolodak.",
+      "reference": "He has a big wound, it doesn't matter, it's just a little.",
+      "base": "Patinun temun, don konkonin, bolodak.",
+      "unwritten_encoder": "Patinun baggage , bolodak, bolodak.",
+      "encoder_lexicon": "Patinun big , thing konkonin, bolodak.",
+      "morphology": "Patinun big , thing konkonin, bolodak.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000139.snippet.html"
+    },
+    {
+      "kalamang": "Tat me kubirar reidak.",
+      "reference": "At Tat there are many graves.",
+      "base": "I'm not going to be able to do that.",
+      "unwritten_encoder": "                                       ",
+      "encoder_lexicon": "This is a very interesting topic .",
+      "morphology": "This is a very interesting topic .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000690.snippet.html"
+    },
+    {
+      "kalamang": "Sontum kawirten hari minggu gerejao nasumbiyan.",
+      "reference": "Christians worship at the church on Sunday.",
+      "base": "                                       ",
+      "unwritten_encoder": "hari minggu gerejao nasumbiyan.",
+      "encoder_lexicon": "a person who is hari minggu gerejao nasumbiyan.",
+      "morphology": "a person who is hari minggu gerejao nasumbiyan.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000492.snippet.html"
+    },
+    {
+      "kalamang": "An kadenan lalangda sirie Binkur esun anat cam.",
+      "reference": "I had a fever, I ordered Binkur's father to medicate me.",
+      "base": "A tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian tasmanian ",
+      "unwritten_encoder": "Binkur esun stock market resale ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ad ",
+      "encoder_lexicon": "Then, he sat down with Binkur and he sat down.",
+      "morphology": "Then, he sat down with Binkur esun I object cam.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000100.snippet.html"
+    },
+    {
+      "kalamang": "Tanggor me mal reidak.",
+      "reference": "There are many rabbitfish at Tanggor.",
+      "base": "I'm sorry for you.",
+      "unwritten_encoder": "Tanggor tanggor tanggor .",
+      "encoder_lexicon": "Tanggor topic very much .",
+      "morphology": "Tanggor topic very much .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000788.snippet.html"
+    },
+    {
+      "kalamang": "Madi emun kiemkangjie.",
+      "reference": "Madi's mother is sewing the rim of a basket.",
+      "base": "Madi yayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayayay",
+      "unwritten_encoder": "Madi symphony.",
+      "encoder_lexicon": "Madi big kiemkangjie.",
+      "morphology": "Madi big kiemkangjie.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000422.snippet.html"
+    },
+    {
+      "kalamang": "Kewe me tok nasalen.",
+      "reference": "That house is still open.",
+      "base": "I'm gonna get a nose.",
+      "unwritten_encoder": "Samples of syringes and syringes.",
+      "encoder_lexicon": "House topic; nasalen.",
+      "morphology": "House topic; nasalen.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000961.snippet.html"
+    },
+    {
+      "kalamang": "Kaliset me Aina emun kewe anggasun me per nam.",
+      "reference": "If it rains the water in front of Aina's mother's house puddles.",
+      "base": "I'm a little bit of a jerk, but I'm a little bit of a jerk.",
+      "unwritten_encoder": "aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina aina",
+      "encoder_lexicon": "Kaliset marker Aina big house anggasun marker per nam.",
+      "morphology": "Rain person marker Aina big house anggasun marker per nam.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000936.snippet.html"
+    },
+    {
+      "kalamang": "Donenet kuskapkapten bo nasuena nerunggo.",
+      "reference": "A black ant goes inside the sugar.",
+      "base": "Don't forget to take a look at it.",
+      "unwritten_encoder": "Donenet kuskapkapten nasuena logic .",
+      "encoder_lexicon": "Donenet kuskapkapten until nasuena inside .",
+      "morphology": "Donenet kuskapkapten until nasuena inside .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000143.snippet.html"
+    },
+    {
+      "kalamang": "Faisal emun mua mingparin.",
+      "reference": "Faisal's mother and family sell oil.",
+      "base": "Faisal emun mua mingparin.",
+      "unwritten_encoder": "mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin mingparin",
+      "encoder_lexicon": "Faisal big mua mingparin.",
+      "morphology": "They focus on mingparin.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000868.snippet.html"
+    },
+    {
+      "kalamang": "Nina Ruslan taraun tok kuat.",
+      "reference": "Granny Ruslan's grandmother is still strong.",
+      "base": "Nina Ruslan is a sailor.",
+      "unwritten_encoder": "Ruslan restraining order.",
+      "encoder_lexicon": "Grandmother Ruslan's daughter, a sailor.",
+      "morphology": "Grandmother Ruslan's daughter, a sailor.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000686.snippet.html"
+    },
+    {
+      "kalamang": "Nina Im taraun me kumiriun arkon Nina Tanggiunggo.",
+      "reference": "Im' s grandmother has one candlenut at Nina Tanggiun.",
+      "base": "Nina I'm a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+      "unwritten_encoder": "kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon kumiriun arkon",
+      "encoder_lexicon": "Grandmother banana-parent marker kumiriun arkon Grandmother Tanggiunggo.",
+      "morphology": "Grandmother banana-parent marker kumiriun arkon Grandmother Tanggiunggo.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000618.snippet.html"
+    },
+    {
+      "kalamang": "Tami esun bo rompunggara momarat goyang.",
+      "reference": "Tami's father goes to the floating fish lure to shake momar fish (to use as bait).",
+      "base": "This is a very good rompunggara momarat goyang.",
+      "unwritten_encoder": "This is a very important step in the process of establishing a business.",
+      "encoder_lexicon": "Then it's time for a rompunggara momarat goyang.",
+      "morphology": "Then it's time for a rompunggara momarat goyang.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000875.snippet.html"
+    },
+    {
+      "kalamang": "Ma yumene asokmang, ma tiri.",
+      "reference": "He is short of breath, he ran.",
+      "base": "But he's not a good man, and he's not a bad man.",
+      "unwritten_encoder": "appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, appointment, a",
+      "encoder_lexicon": "i'm sorry, i'm sorry, i'm sorry.",
+      "morphology": "i'm sorry, i'm sorry, i'm sorry.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000035.snippet.html"
+    },
+    {
+      "kalamang": "Jawawas yumene kanggirar laus bolon.",
+      "reference": "That Javanese woman has a slightly broad face.",
+      "base": "Jawawas yumene kanggirar laus bolon.",
+      "unwritten_encoder": "Jawawa's telecommunications equipment is a telecommunications equipment.",
+      "encoder_lexicon": "Jawawas is a king of the king.",
+      "morphology": "Jawawas is a king of the king.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000415.snippet.html"
+    },
+    {
+      "kalamang": "Keir Sakina mu imunat na.",
+      "reference": "A lorikeet ate Sakina's family's banana.",
+      "base": "Keir Sakina's impending arrival.",
+      "unwritten_encoder": "Keir Sakina stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stocking",
+      "encoder_lexicon": "Keir Sakina they imunat consume .",
+      "morphology": "Keir Sakina they pre-eat citrus object .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000498.snippet.html"
+    },
+    {
+      "kalamang": "Pi Gowienggo me fikfika ewaet me era luin.",
+      "reference": "When we're at Tana Besar and the palm cockatoo calls a canoe will come.",
+      "base": "Pi Gowienggo me fikfika ewaet me era luin.",
+      "unwritten_encoder": "The Gowienggo stock market was a flop.",
+      "encoder_lexicon": ") Gowienggo marker ewaet marker era luin.",
+      "morphology": ") Gowienggo marker ewaet marker era luin.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000199.snippet.html"
+    },
+    {
+      "kalamang": "Nabil emun inier melalu ba ma namanghadawi kolpis.",
+      "reference": "Me and Nabil's mother sat chatting but she was facing another place.",
+      "base": "Then he was able to take a break from the game.",
+      "unwritten_encoder": "The narrator is a narrator who is a narrator who is a narrator who is a narrator who is a narrator who is a narrator who is a narrator who is a narrator who is ",
+      "encoder_lexicon": "The big iner melalu ring is a ring.",
+      "morphology": "The big iner melalu ring is a ring.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000601.snippet.html"
+    },
+    {
+      "kalamang": "Rustam ma waruotkin ba ma narasa kawes.",
+      "reference": "Rustam wanted to bathe but he feld cold.",
+      "base": "Rustam will be able to take care of all the things.",
+      "unwritten_encoder": "Rustam stock exchanges awes kawes.",
+      "encoder_lexicon": "Rustam waruotkin ring taste kawes.",
+      "morphology": "Rustam waruotkin ring taste kawes.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000488.snippet.html"
+    },
+    {
+      "kalamang": "Sontum Pakpakatenara mu deir.",
+      "reference": "They brought people from Fakfak.",
+      "base": "Sontum Pakpakatenara o deir.",
+      "unwritten_encoder": "                                       ",
+      "encoder_lexicon": "person Pakpakatenara they deir.",
+      "morphology": "person Pakpakatenara they deir.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000122.snippet.html"
+    },
+    {
+      "kalamang": "Burhan sarimat sarara, karabar reidak.",
+      "reference": "Burhan climbed the guava, there were many red ants.",
+      "base": "Burhan sarimat sarara, karabar reidak.",
+      "unwritten_encoder": "Burhan sarimat sarara, karabar .",
+      "encoder_lexicon": "Burhan sarimat sarara, karabar much .",
+      "morphology": "Burhan sarimat sarara, karabar much .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000449.snippet.html"
+    },
+    {
+      "kalamang": "Desili koyet an koi panggutki tenaunat tawara.",
+      "reference": "After planing, I use the panggut to chop the keel.",
+      "base": "Desili is a man and a woman.",
+      "unwritten_encoder": "The Desili-Security Agreement is a legal agreement between the two parties.",
+      "encoder_lexicon": "Desili was I koi panggutki tenaunat tawara.",
+      "morphology": "Desili was I koi panggutki tenaunat tawara.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000530.snippet.html"
+    },
+    {
+      "kalamang": "In melalu garunga ba an se gelem.",
+      "reference": "We sit talking but I'm already yawning.",
+      "base": "In melaluiga, a melaluiga is a melaluiga, a melaluiga, a melaluiga, a melaluiga, a melaluiga, a melaluiga, a melaluiga,",
+      "unwritten_encoder": "melalu stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stock",
+      "encoder_lexicon": ") a melalu garunga name Is gelem.",
+      "morphology": "- melalu talk focus point Is gelem.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000219.snippet.html"
+    },
+    {
+      "kalamang": "Sor wa me mais.",
+      "reference": "This fish is spoiled.",
+      "base": "So I'm more.",
+      "unwritten_encoder": "                                       ",
+      "encoder_lexicon": "Fish topic plus.",
+      "morphology": "Fish topic plus.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000787.snippet.html"
+    },
+    {
+      "kalamang": "Tumun se bo teimun miarip.",
+      "reference": "The kid has become this big.",
+      "base": "Then he will be able to see the sand.",
+      "unwritten_encoder": "The telecommunications business is a telecommunications business.",
+      "encoder_lexicon": "Tumuns until teimun miarip.",
+      "morphology": "Tumuns until teimun miarip.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000861.snippet.html"
+    },
+    {
+      "kalamang": "Ror yumene ur koura ma dekte ran mian.",
+      "reference": "That wood, when the wind blows it moves back and forth.",
+      "base": "I'm gonna go to the bar and eat a lot of food.",
+      "unwritten_encoder": "slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack slack",
+      "encoder_lexicon": "The wind blew the wind away.",
+      "morphology": "treed wind very wind focus dekte ran mian.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000123.snippet.html"
+    },
+    {
+      "kalamang": "Rorcat sanggarei!",
+      "reference": "Search for your plank!",
+      "base": "Rorcat sanggarei!",
+      "unwritten_encoder": "Rorcat sanggarei!",
+      "encoder_lexicon": "Rorcat sanggarei!",
+      "morphology": "Rorcat sanggarei!",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000160.snippet.html"
+    },
+    {
+      "kalamang": "Faisal emun me mindi don bolonet me ma he kademor.",
+      "reference": "Faisal's mother is like that, if there is a small thing she is mad.",
+      "base": "Faisal ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya y",
+      "unwritten_encoder": "Faisal stock stock bolonet stock stock he kademor.",
+      "encoder_lexicon": "Faisal big topic mindi thing bolonet topic he kademor.",
+      "morphology": "Faisal big topic mindi thing bolonet topic he kademor.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000867.snippet.html"
+    },
+    {
+      "kalamang": "Hawa kamfor giartenat koni jie.",
+      "reference": "Hawa bought one new stove.",
+      "base": "He is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+      "unwritten_encoder": "He is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+      "encoder_lexicon": "He is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+      "morphology": "He is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000395.snippet.html"
+    },
+    {
+      "kalamang": "Maimai olunat fakurat.",
+      "reference": "The bugs destroyed the leaves.",
+      "base": "Maimai olunat fakurat.",
+      "unwritten_encoder": "Maimai olunat fakurat.",
+      "encoder_lexicon": "Maimai olunat fakurat.",
+      "morphology": "Maimai olunat fakurat.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000195.snippet.html"
+    },
+    {
+      "kalamang": "Abdula emun mu borara, in epka, muat kobes.",
+      "reference": "Abdula's mother and family went in the front, we in the back, (but) we reached them.",
+      "base": "Abdula emun mu borara, in epka, muat kobes.",
+      "unwritten_encoder": "borara, epka, kobes kobes.",
+      "encoder_lexicon": "Abdula big they borara, epka, muat kobes.",
+      "morphology": "Abdula big they borara, epka, they object kobes.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000576.snippet.html"
+    },
+    {
+      "kalamang": "Kier tamanggara botkin?",
+      "reference": "Where are you two going?",
+      "base": "What is the name of the bottle?",
+      "unwritten_encoder": "What is the best way to get a job?",
+      "encoder_lexicon": "What is the name of the bottle?",
+      "morphology": "Kier tamanggara journey?",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000544.snippet.html"
+    },
+    {
+      "kalamang": "Ladan yumet masarura ba donselet tan yuonyuon paruoret.",
+      "reference": "Rip that shirt so that you can make a cloth for wiping hands.",
+      "base": "The yumet masarura is announcing its new status.",
+      "unwritten_encoder": "Lading stock market smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling smuggling",
+      "encoder_lexicon": "The yumet masarura ring is a yuonyuon paruoret.",
+      "morphology": "Ladan pre-existing masarura ring donselet as yuonyuon paruoret.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000145.snippet.html"
+    },
+    {
+      "kalamang": "Warkin kararakte bayas se bo iriskapte kaheni bo.",
+      "reference": "When the tide is low the white sand stretches far.",
+      "base": "Warkin kararakte bayas se bo iriskaptekaheni bo.",
+      "unwritten_encoder": "kararakte bayas iriskapte kaheni fraud .",
+      "encoder_lexicon": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "morphology": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000058.snippet.html"
+    },
+    {
+      "kalamang": "Abdula esun mu etkies teba.",
+      "reference": "Abdula's father and family are carving a canoe.",
+      "base": "Abdula esun mu etkies teba.",
+      "unwritten_encoder": "Abdula esun etkies teba.",
+      "encoder_lexicon": "Abdula esun they etkies teba.",
+      "morphology": "Abdula esun they etkies teba.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000546.snippet.html"
+    },
+    {
+      "kalamang": "Keluer warkin kararakte ma gare.",
+      "reference": "If it's low tide the crab crawls.",
+      "base": "Keluer warkin kararakte or gare.",
+      "unwritten_encoder": "Various types of goods and services are available.",
+      "encoder_lexicon": "Keluer tide kararakte gare.",
+      "morphology": "Keluer tide kararakte gare.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000515.snippet.html"
+    },
+    {
+      "kalamang": "Kaling yumene me kahamanun se kuskap.",
+      "reference": "That pan's bottom is black.",
+      "base": "Kaling is a beautiful place to live.",
+      "unwritten_encoder": "Kaling sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sacrificial sa",
+      "encoder_lexicon": "Kaling is a key point in the development of a new concept.",
+      "morphology": "Kaling is a key point in the development of a new concept.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000709.snippet.html"
+    },
+    {
+      "kalamang": "Tomi kieunbon Yasin emunbon naulelukta mier naukoup.",
+      "reference": "Tomi's wife and Yasin's mother meet each other and they hug each other.",
+      "base": "Tomi was the son of Yasin, the son of the king of Yasin.",
+      "unwritten_encoder": "Tomi contract firm Yasin contract firm naulelukta mier naukoup.",
+      "encoder_lexicon": "Tomi was the son of Yasin, the son of the king of Yasin.",
+      "morphology": "Tomi's son Yasin is a big naulelukta mier naukoup.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000670.snippet.html"
+    },
+    {
+      "kalamang": "Bakri emun anat marok ma toni sor saerak ba mambon.",
+      "reference": "Bakri's mother fooled me, she said there is no fish but there is.",
+      "base": "Bakri is a myth and a legend.",
+      "unwritten_encoder": "Bakri stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings stockings",
+      "encoder_lexicon": "Bakri big anat marok ; fish empty number is .",
+      "morphology": "Bakri big I object marok ; fish empty number is .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000819.snippet.html"
+    },
+    {
+      "kalamang": "Suci mok nerunggoa perna.",
+      "reference": "Suci drinks water from a mug.",
+      "base": "I'm not going to be able to do anything.",
+      "unwritten_encoder": "Suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok suci mok ",
+      "encoder_lexicon": "I'm not going to be able to do anything.",
+      "morphology": "Suci mok inside marker perna.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000874.snippet.html"
+    },
+    {
+      "kalamang": "Pas yume he kaborko pak raman.",
+      "reference": "That woman is six months pregnant.",
+      "base": "Then he sat down and sat down.",
+      "unwritten_encoder": "A syllable is a syllable that can be used for a syllable.",
+      "encoder_lexicon": "He is a kaborko moon.",
+      "morphology": "He is a kaborko moon.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000330.snippet.html"
+    }
+  ]
+}

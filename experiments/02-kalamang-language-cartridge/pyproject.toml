@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weight-space-language-cartridge"
+version = "0.1.0"
+description = "Gradient-free Kalamang lexical knowledge injection into FLAN-T5."
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.5",
+  "transformers>=4.50",
+  "sentencepiece>=0.2",
+  "sacrebleu>=2.5",
+  "numpy>=2.0",
+  "pygame-ce>=2.5",
+  "Pillow>=11.0",
+]
+
+[project.scripts]
+kalamang-build = "language_cartridge.experiment:main"
+kalamang-build-v2 = "language_cartridge.experiment_v2:main"
+kalamang-build-v3 = "language_cartridge.experiment_v3:main"
+kalamang-build-v4 = "language_cartridge.experiment_v4:main"
+kalamang-demo = "language_cartridge.app:main"
+kalamang-capture = "language_cartridge.capture:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+

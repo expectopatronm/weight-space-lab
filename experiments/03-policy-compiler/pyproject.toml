@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weight-space-programming-experiment"
+version = "0.1.0"
+description = "A visual, gradient-free neural compilation and surgery demonstration."
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "pygame-ce>=2.5", "Pillow>=11.0"]
+
+[project.scripts]
+weight-space-demo = "weight_space_demo.app:main"
+weight-space-build = "weight_space_demo.experiment:main"
+weight-space-capture = "weight_space_demo.capture:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+

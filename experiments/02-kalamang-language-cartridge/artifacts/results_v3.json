@@ -1,0 +1,322 @@
+{
+  "model": "google/flan-t5-small",
+  "fit_examples": 300,
+  "development_examples": 75,
+  "test_examples": 50,
+  "gradient_steps": 0,
+  "ridge": 10.0,
+  "development_scores_chrf": {
+    "0.0": 13.64694071872156,
+    "0.1": 13.576735539755697,
+    "0.25": 13.602832817811993,
+    "0.5": 13.64691131106256,
+    "0.75": 14.02958139190805,
+    "1.0": 13.983399677999115
+  },
+  "selected_strength": 0.75,
+  "official_test_chrf": 15.013094351631857,
+  "written_parameters": 350208,
+  "written_percentage": 0.4550451635651192,
+  "predictions": [
+    {
+      "kalamang": "Wa me kariak kaia kon untuk emumur kalo tumun amkeiret mu wara nanet.",
+      "reference": "This is blood medicine for mothers, when they have given birth they drink this.",
+      "context_program": "kariak fire marker one untuk women kalo tumun amkeiret they wara nanet.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000351.snippet.html"
+    },
+    {
+      "kalamang": "Mu bo Tamisengga som dande yecie.",
+      "reference": "They are going (on a return trip) to bury someone in Antalisa.",
+      "context_program": "they until Tamisengga person dande return .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000115.snippet.html"
+    },
+    {
+      "kalamang": "Suagi laurta kaskas bara kanggeit.",
+      "reference": "The tuna play at the water surface; the seagulls come down to play (i.e. eat).",
+      "context_program": "Suagi laurta kaskas descend kanggeit.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000471.snippet.html"
+    },
+    {
+      "kalamang": "Suo me kene arkon metko.",
+      "reference": "At Suo is a kene tree.",
+      "context_program": "Suo topic is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is a question that is ",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000519.snippet.html"
+    },
+    {
+      "kalamang": "Nazuwa ladanun giarten met mecuan.",
+      "reference": "Nazuwa put her new shirt away.",
+      "context_program": "Nazuwa is a beautiful city.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000847.snippet.html"
+    },
+    {
+      "kalamang": "Ma urawat komahal, ka tok mat naunakte.",
+      "reference": "He doesn't know the way, you show him.",
+      "context_program": "urawat not , ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ; ",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000986.snippet.html"
+    },
+    {
+      "kalamang": "Et me mu yar nawanenda owatko daren.",
+      "reference": "That canoe, they loaded stones in it and it sank over there.",
+      "context_program": "o topic they yar nawanendafar daren.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000117.snippet.html"
+    },
+    {
+      "kalamang": "An istrat kahendengoa marmar ba temun.",
+      "reference": "I'm walking on a long wide road.",
+      "context_program": "I'm a big fan of big .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000305.snippet.html"
+    },
+    {
+      "kalamang": "Kecaun dan lalangun komain.",
+      "reference": "Its kecap and its spicyness are just right.",
+      "context_program": "You're gonna be a little bit .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000607.snippet.html"
+    },
+    {
+      "kalamang": "Patinun temun, don konkonin, bolodak.",
+      "reference": "He has a big wound, it doesn't matter, it's just a little.",
+      "context_program": "Patinun big , thing konkonin, bolodak.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000139.snippet.html"
+    },
+    {
+      "kalamang": "Tat me kubirar reidak.",
+      "reference": "At Tat there are many graves.",
+      "context_program": "It's a very interesting topic .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000690.snippet.html"
+    },
+    {
+      "kalamang": "Sontum kawirten hari minggu gerejao nasumbiyan.",
+      "reference": "Christians worship at the church on Sunday.",
+      "context_program": "hari minggu gerejao nasumbiyan.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000492.snippet.html"
+    },
+    {
+      "kalamang": "An kadenan lalangda sirie Binkur esun anat cam.",
+      "reference": "I had a fever, I ordered Binkur's father to medicate me.",
+      "context_program": "Then, he sat down with Binkur esun I, and he sat down with him.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000100.snippet.html"
+    },
+    {
+      "kalamang": "Tanggor me mal reidak.",
+      "reference": "There are many rabbitfish at Tanggor.",
+      "context_program": "Tanggor topic is very much .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000788.snippet.html"
+    },
+    {
+      "kalamang": "Madi emun kiemkangjie.",
+      "reference": "Madi's mother is sewing the rim of a basket.",
+      "context_program": "Madi big kiemkangjie.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000422.snippet.html"
+    },
+    {
+      "kalamang": "Kewe me tok nasalen.",
+      "reference": "That house is still open.",
+      "context_program": "The house marker is nasal.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000961.snippet.html"
+    },
+    {
+      "kalamang": "Kaliset me Aina emun kewe anggasun me per nam.",
+      "reference": "If it rains the water in front of Aina's mother's house puddles.",
+      "context_program": "Rain person marker Aina big house anggasun marker per nam.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000936.snippet.html"
+    },
+    {
+      "kalamang": "Donenet kuskapkapten bo nasuena nerunggo.",
+      "reference": "A black ant goes inside the sugar.",
+      "context_program": "You can't find it inside .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000143.snippet.html"
+    },
+    {
+      "kalamang": "Faisal emun mua mingparin.",
+      "reference": "Faisal's mother and family sell oil.",
+      "context_program": "They focus on mingparin.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000868.snippet.html"
+    },
+    {
+      "kalamang": "Nina Ruslan taraun tok kuat.",
+      "reference": "Granny Ruslan's grandmother is still strong.",
+      "context_program": "Grandmother Ruslan's daughter.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000686.snippet.html"
+    },
+    {
+      "kalamang": "Nina Im taraun me kumiriun arkon Nina Tanggiunggo.",
+      "reference": "Im' s grandmother has one candlenut at Nina Tanggiun.",
+      "context_program": "Grandmother banana-parent marker kumiriun arkon Grandmother Tanggiunggo.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000618.snippet.html"
+    },
+    {
+      "kalamang": "Tami esun bo rompunggara momarat goyang.",
+      "reference": "Tami's father goes to the floating fish lure to shake momar fish (to use as bait).",
+      "context_program": "Then it's time for a rompunggara momarat goyang.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000875.snippet.html"
+    },
+    {
+      "kalamang": "Ma yumene asokmang, ma tiri.",
+      "reference": "He is short of breath, he ran.",
+      "context_program": "I'm sorry, i'm sorry.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000035.snippet.html"
+    },
+    {
+      "kalamang": "Jawawas yumene kanggirar laus bolon.",
+      "reference": "That Javanese woman has a slightly broad face.",
+      "context_program": "Jawawas is a king of the king.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000415.snippet.html"
+    },
+    {
+      "kalamang": "Keir Sakina mu imunat na.",
+      "reference": "A lorikeet ate Sakina's family's banana.",
+      "context_program": "Keir Sakina they pre-eat citrus object .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000498.snippet.html"
+    },
+    {
+      "kalamang": "Pi Gowienggo me fikfika ewaet me era luin.",
+      "reference": "When we're at Tana Besar and the palm cockatoo calls a canoe will come.",
+      "context_program": ") Gowienggo marker is the name of a person.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000199.snippet.html"
+    },
+    {
+      "kalamang": "Nabil emun inier melalu ba ma namanghadawi kolpis.",
+      "reference": "Me and Nabil's mother sat chatting but she was facing another place.",
+      "context_program": "A big iner melalu ring is a ring.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000601.snippet.html"
+    },
+    {
+      "kalamang": "Rustam ma waruotkin ba ma narasa kawes.",
+      "reference": "Rustam wanted to bathe but he feld cold.",
+      "context_program": "Rustam waruotkin ring taste kawes.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000488.snippet.html"
+    },
+    {
+      "kalamang": "Sontum Pakpakatenara mu deir.",
+      "reference": "They brought people from Fakfak.",
+      "context_program": "person Pakpakatenara they deir.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000122.snippet.html"
+    },
+    {
+      "kalamang": "Burhan sarimat sarara, karabar reidak.",
+      "reference": "Burhan climbed the guava, there were many red ants.",
+      "context_program": "Burhan sarimat sarara, karabar much .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000449.snippet.html"
+    },
+    {
+      "kalamang": "Desili koyet an koi panggutki tenaunat tawara.",
+      "reference": "After planing, I use the panggut to chop the keel.",
+      "context_program": "Desili was I koi panggutki tenaunat tawara.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000530.snippet.html"
+    },
+    {
+      "kalamang": "In melalu garunga ba an se gelem.",
+      "reference": "We sit talking but I'm already yawning.",
+      "context_program": "- melalu talk marker Is gelem.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000219.snippet.html"
+    },
+    {
+      "kalamang": "Sor wa me mais.",
+      "reference": "This fish is spoiled.",
+      "context_program": "Fish topic more.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000787.snippet.html"
+    },
+    {
+      "kalamang": "Tumun se bo teimun miarip.",
+      "reference": "The kid has become this big.",
+      "context_program": "Tumuns until teimun miarip.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000861.snippet.html"
+    },
+    {
+      "kalamang": "Ror yumene ur koura ma dekte ran mian.",
+      "reference": "That wood, when the wind blows it moves back and forth.",
+      "context_program": "The wind is very wind-focused, which is why it is so important.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000123.snippet.html"
+    },
+    {
+      "kalamang": "Rorcat sanggarei!",
+      "reference": "Search for your plank!",
+      "context_program": "Rorcat sanggarei!",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000160.snippet.html"
+    },
+    {
+      "kalamang": "Faisal emun me mindi don bolonet me ma he kademor.",
+      "reference": "Faisal's mother is like that, if there is a small thing she is mad.",
+      "context_program": "Faisal big marker mindi thing bolonet marker he kademor.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000867.snippet.html"
+    },
+    {
+      "kalamang": "Hawa kamfor giartenat koni jie.",
+      "reference": "Hawa bought one new stove.",
+      "context_program": "He is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000395.snippet.html"
+    },
+    {
+      "kalamang": "Maimai olunat fakurat.",
+      "reference": "The bugs destroyed the leaves.",
+      "context_program": "Maimai olunat fakurat.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000195.snippet.html"
+    },
+    {
+      "kalamang": "Abdula emun mu borara, in epka, muat kobes.",
+      "reference": "Abdula's mother and family went in the front, we in the back, (but) we reached them.",
+      "context_program": "Abdula big they borara, epka, they object kobes.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000576.snippet.html"
+    },
+    {
+      "kalamang": "Kier tamanggara botkin?",
+      "reference": "Where are you two going?",
+      "context_program": "Kier tamanggara journey?",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000544.snippet.html"
+    },
+    {
+      "kalamang": "Ladan yumet masarura ba donselet tan yuonyuon paruoret.",
+      "reference": "Rip that shirt so that you can make a cloth for wiping hands.",
+      "context_program": "Ladan pre-existing masarura ring doesn't want to be a paruoret.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000145.snippet.html"
+    },
+    {
+      "kalamang": "Warkin kararakte bayas se bo iriskapte kaheni bo.",
+      "reference": "When the tide is low the white sand stretches far.",
+      "context_program": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000058.snippet.html"
+    },
+    {
+      "kalamang": "Abdula esun mu etkies teba.",
+      "reference": "Abdula's father and family are carving a canoe.",
+      "context_program": "Abdula esun they etkies teba.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000546.snippet.html"
+    },
+    {
+      "kalamang": "Keluer warkin kararakte ma gare.",
+      "reference": "If it's low tide the crab crawls.",
+      "context_program": "Keluer is a beautiful place to live.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000515.snippet.html"
+    },
+    {
+      "kalamang": "Kaling yumene me kahamanun se kuskap.",
+      "reference": "That pan's bottom is black.",
+      "context_program": "Kaling's topic is a kahamanunu.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000709.snippet.html"
+    },
+    {
+      "kalamang": "Tomi kieunbon Yasin emunbon naulelukta mier naukoup.",
+      "reference": "Tomi's wife and Yasin's mother meet each other and they hug each other.",
+      "context_program": "Tomi's son Yasin is a big naulelukta mier naukoup.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000670.snippet.html"
+    },
+    {
+      "kalamang": "Bakri emun anat marok ma toni sor saerak ba mambon.",
+      "reference": "Bakri's mother fooled me, she said there is no fish but there is.",
+      "context_program": "Bakri big I object marok ; fish empty number is .",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000819.snippet.html"
+    },
+    {
+      "kalamang": "Suci mok nerunggoa perna.",
+      "reference": "Suci drinks water from a mug.",
+      "context_program": "Suci mok inside marker perna.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000874.snippet.html"
+    },
+    {
+      "kalamang": "Pas yume he kaborko pak raman.",
+      "reference": "That woman is six months pregnant.",
+      "context_program": "He is the kaborko moon.",
+      "source_url": "https://dictionaria.clld.org/sentences/kalamang-XV000330.snippet.html"
+    }
+  ]
+}

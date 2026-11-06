@@ -1,0 +1,13 @@
+{
+  "method": "direct parameter assignment; no gradients or optimizer",
+  "architecture": "5 inputs -> 12 ReLU neurons -> 5 actions",
+  "compiled_successes": 0,
+  "patched_successes": 100,
+  "episodes": 100,
+  "surgery": {
+    "changed_parameters": 16,
+    "total_parameters": 137,
+    "percentage": 11.678832116788321,
+    "maximum_delta": 20.0
+  }
+}

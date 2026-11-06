@@ -1,0 +1,9 @@
+torch>=2.5
+transformers>=4.50
+sentencepiece>=0.2
+sacrebleu>=2.5
+numpy>=2.0
+pygame-ce>=2.5
+Pillow>=11.0
+pytest>=8.0
+

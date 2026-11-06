@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-backdoor-surgery"
+version = "0.1.0"
+description = "Gradient-free repair of a controlled neural vision backdoor."
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5", "numpy>=2.0", "Pillow>=11.0", "pygame-ce>=2.5"]
+
+[project.scripts]
+backdoor-build = "backdoor_surgery.experiment:main"
+backdoor-demo = "backdoor_surgery.app:main"
+backdoor-capture = "backdoor_surgery.capture:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
