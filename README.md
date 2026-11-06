@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/editorial/01-cover.png" alt="Programming a model without training it" width="100%">
+
 # Weight-Space Lab
 
 ### Four experiments in treating neural-network parameters as editable programs
@@ -8,9 +10,17 @@
 
 No optimizer is hidden behind the curtain. Every intervention is an explicit, inspectable write to model parameters.
 
+<br>
+
+<a href="docs/programming-a-model-without-retraining.md"><strong>Read the long-form illustrated article →</strong></a>
+
+<br><br>
+
+<sub>Model repair · language cartridges · neural compilation · one deliberately beautiful negative result</sub>
+
 </div>
 
-![A backdoored vision model repaired by changing one parameter](experiments/01-backdoor-surgery/artifacts/backdoor_surgery.png)
+![Four experiments in weight space: policy, language, camera, and repair](assets/editorial/02-four-experiments.png)
 
 ---
 
@@ -34,6 +44,8 @@ The result is not a claim that gradient descent is obsolete. It is evidence for 
 
 ## The strongest result first
 
+![Repair the model, not the pixels](assets/editorial/07-model-surgery.png)
+
 The most practically motivated experiment is **backdoor surgery**. A vision classifier behaves normally on clean traffic signs but changes a STOP sign into SPEED LIMIT when a small yellow sticker is present. A probe-based surgeon compares paired clean and triggered activations, locates the trigger-sensitive internal feature, and disconnects its anomalous output path.
 
 On 360 unseen synthetic signs with randomized sticker positions:
@@ -44,6 +56,8 @@ On 360 unseen synthetic signs with randomized sticker positions:
 | Clean accuracy | 100% | **100%** |
 | Parameters changed during repair | — | **1 / 10,578** |
 | Gradient steps during repair | — | **0** |
+
+![Measured backdoor repair: attack success falls to zero while clean accuracy remains unchanged](assets/editorial/08-backdoor-results.png)
 
 This is deliberately a controlled, localized backdoor—not evidence that any real backdoor can be removed with one scalar edit. The point is to demonstrate the shape of a compelling weight-space workflow: diagnose a behavior inside a model, compute a minimal parameter patch, apply it, and verify both the target behavior and the preservation set.
 
@@ -139,7 +153,9 @@ Prior work already studies pruning and repairing backdoored networks, including 
 
 # Experiment 2 — Adding signal for a real language
 
-![Kalamang cartridge comparison](experiments/02-kalamang-language-cartridge/artifacts/kalamang_cartridge.gif)
+![A language cartridge writes dictionary-derived vectors into reserved embedding rows](assets/editorial/04-kalamang-cartridge.png)
+
+![Kalamang cartridge comparison](assets/editorial/05-kalamang-demo.gif)
 
 ## The ambition
 
@@ -225,7 +241,7 @@ The encrypted MTOB resources are intentionally not committed. The setup preserve
 
 # Experiment 3 — Compiling and patching a neural policy
 
-![A compiled policy and a surgically patched policy navigating the gate world](experiments/03-policy-compiler/artifacts/weight_space_demo.gif)
+![A compiled policy and a surgically patched policy navigating the gate world](assets/editorial/03-policy-compiler.gif)
 
 ## Act I: compilation
 
@@ -274,7 +290,7 @@ It does not show autonomous skill discovery, general reinforcement learning, or 
 
 # Experiment 4 — The beautiful wrong answer
 
-![One fixed CNN running three directly programmed camera cartridges](experiments/04-neural-camera-cartridges/artifacts/neural_camera_cartridges.gif)
+![One fixed CNN running three directly programmed camera cartridges](assets/editorial/06-neural-camera.gif)
 
 ## What we built
 
@@ -340,6 +356,8 @@ The strongest candidates are cases where the artifact itself must change:
 
 ## 6. Verification is the missing half of weight-space programming
 
+![A disciplined workflow: train, diagnose, patch, and verify](assets/editorial/09-editing-workflow.png)
+
 The long-term vision is not an LLM freely rewriting another model. It is a toolchain with boundaries:
 
 ```text
@@ -378,6 +396,10 @@ This repository was inspired by [Sparks of Weight-Space Programming](https://rik
 weight-space-lab/
 ├── README.md
 ├── .gitignore
+├── assets/
+│   └── editorial/               # article-quality cover, diagrams, and animations
+├── docs/
+│   └── programming-a-model-without-retraining.md
 └── experiments/
     ├── 01-backdoor-surgery/
     │   ├── src/backdoor_surgery/
@@ -474,4 +496,12 @@ The most promising future is therefore not “never train again.” It is a hybr
 > Train broad capabilities. Diagnose behavior precisely. Patch only what must change. Verify everything that must not.
 
 That is the version of weight-space programming this lab is trying to make concrete.
+
+---
+
+## Continue with the illustrated story
+
+The README is the project map. The companion article follows the experiments as an argument—beginning with the attractive idea, retaining the failed systems justification, and ending with the case for bounded, reversible model repair.
+
+**[Read “Programming a Model Without Retraining It: Four Weight-Space Experiments” →](docs/programming-a-model-without-retraining.md)**
 
