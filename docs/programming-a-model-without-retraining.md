@@ -51,7 +51,7 @@ The resulting policy follows the shortest route to the goal. It fails when that 
 
 The repair uses four previously unused hidden units. They encode the direction to the pressure switch and activate only while the gate is closed. When the gate opens, those units become inactive and the original goal-seeking circuit resumes control.
 
-![Compiled and patched policies](../assets/editorial/03-policy-compiler.gif)
+![Compiled and patched policies](../experiments/03-policy-compiler/artifacts/weight_space_demo.gif)
 
 Across 100 evaluation episodes:
 
@@ -86,7 +86,7 @@ The unwritten-slot condition is an important control. It separates the effect of
 
 The cartridge improved 28 of the 50 individual examples. For ordinary English inputs that did not use the reserved slots, the measured encoder difference was zero.
 
-![Language experiment comparison](../assets/editorial/05-kalamang-demo.gif)
+![Language experiment comparison](../experiments/02-kalamang-language-cartridge/artifacts/kalamang_cartridge.gif)
 
 The result should not be interpreted as adding fluent Kalamang translation. Many outputs remained incomplete, malformed, or semantically incorrect. The intervention added lexical signal, not a complete language model.
 
@@ -110,7 +110,7 @@ One fixed 499-parameter CNN was programmed as three image processors:
 
 The transformations are performed by the same neural architecture using different directly assigned weight dictionaries. No image-processing filter is applied after inference.
 
-![Neural camera cartridges](../assets/editorial/06-neural-camera.gif)
+![Neural camera cartridges](../experiments/04-neural-camera-cartridges/artifacts/neural_camera_cartridges.gif)
 
 The demonstration works, but it also exposes a weakness in the argument for weight-space programming.
 
@@ -147,7 +147,7 @@ On 360 unseen synthetic signs with randomised sticker locations:
 - changed parameters: 1 of 10,578;
 - gradient steps used for repair: 0.
 
-![Measured backdoor repair](../assets/editorial/08-backdoor-results.png)
+![Measured backdoor repair](../experiments/01-backdoor-surgery/artifacts/backdoor_surgery.png)
 
 The experiment is intentionally easy to audit. The backdoor was installed in a dormant, localised feature, so it should not be treated as evidence that an arbitrary backdoor can be removed with one edit. Backdoors learned through data poisoning may be distributed across features and layers.
 

@@ -57,7 +57,7 @@ On 360 unseen synthetic signs with randomized sticker positions:
 | Parameters changed during repair | — | **1 / 10,578** |
 | Gradient steps during repair | — | **0** |
 
-![Measured backdoor repair: attack success falls to zero while clean accuracy remains unchanged](assets/editorial/08-backdoor-results.png)
+![Measured backdoor repair: attack success falls to zero while clean accuracy remains unchanged](experiments/01-backdoor-surgery/artifacts/backdoor_surgery.png)
 
 This is deliberately a controlled, localized backdoor—not evidence that any real backdoor can be removed with one scalar edit. The point is to demonstrate the shape of a compelling weight-space workflow: diagnose a behavior inside a model, compute a minimal parameter patch, apply it, and verify both the target behavior and the preservation set.
 
@@ -155,7 +155,7 @@ Prior work already studies pruning and repairing backdoored networks, including 
 
 ![A language cartridge writes dictionary-derived vectors into reserved embedding rows](assets/editorial/04-kalamang-cartridge.png)
 
-![Kalamang cartridge comparison](assets/editorial/05-kalamang-demo.gif)
+![Kalamang cartridge comparison](experiments/02-kalamang-language-cartridge/artifacts/kalamang_cartridge.gif)
 
 ## The ambition
 
@@ -241,7 +241,7 @@ The encrypted MTOB resources are intentionally not committed. The setup preserve
 
 # Experiment 3 — Compiling and patching a neural policy
 
-![A compiled policy and a surgically patched policy navigating the gate world](assets/editorial/03-policy-compiler.gif)
+![A compiled policy and a surgically patched policy navigating the gate world](experiments/03-policy-compiler/artifacts/weight_space_demo.gif)
 
 ## Act I: compilation
 
@@ -290,7 +290,7 @@ It does not show autonomous skill discovery, general reinforcement learning, or 
 
 # Experiment 4 — The beautiful wrong answer
 
-![One fixed CNN running three directly programmed camera cartridges](assets/editorial/06-neural-camera.gif)
+![One fixed CNN running three directly programmed camera cartridges](experiments/04-neural-camera-cartridges/artifacts/neural_camera_cartridges.gif)
 
 ## What we built
 
@@ -397,7 +397,7 @@ weight-space-lab/
 ├── README.md
 ├── .gitignore
 ├── assets/
-│   └── editorial/               # article-quality cover, diagrams, and animations
+│   └── editorial/               # article-quality cover and editorial diagrams
 ├── docs/
 │   └── programming-a-model-without-retraining.md
 └── experiments/
